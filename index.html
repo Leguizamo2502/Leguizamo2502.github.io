@@ -19,25 +19,26 @@
   </script>
 </head>
 <body>
-  <a class="skip" href="#inicio">Saltar al contenido</a>
+  <a class="skip" href="#inicio" data-i18n="skip">Saltar al contenido</a>
 
   <header class="nav" id="nav">
     <div class="container nav__inner">
       <a href="#inicio" class="logo"><span class="logo__mark">SL</span><span class="logo__text">Sergio Leguizamo</span></a>
-      <nav class="nav__links" id="menu" aria-label="Principal">
-        <a href="#sobre-mi">Sobre mí</a>
-        <a href="#habilidades">Habilidades</a>
-        <a href="#proyectos">Proyectos</a>
-        <a href="#experiencia">Experiencia</a>
-        <a href="#educacion">Educación</a>
-        <a href="#contacto">Contacto</a>
+      <nav class="nav__links" id="menu" aria-label="Principal" data-i18n-aria="nav.label">
+        <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+        <a href="#habilidades" data-i18n="nav.skills">Habilidades</a>
+        <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+        <a href="#experiencia" data-i18n="nav.experience">Experiencia</a>
+        <a href="#educacion" data-i18n="nav.education">Educación</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
       </nav>
       <div class="nav__actions">
-        <button class="icon-btn" id="theme-toggle" aria-label="Cambiar tema claro/oscuro">
+        <button class="icon-btn lang-btn mono" id="lang-toggle" aria-label="Switch to English" data-i18n-aria="lang.aria" data-i18n="lang.btn">EN</button>
+        <button class="icon-btn" id="theme-toggle" aria-label="Cambiar tema claro/oscuro" data-i18n-aria="theme.aria">
           <svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
           <svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
         </button>
-        <button class="icon-btn nav__burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <button class="icon-btn nav__burger" id="burger" aria-label="Abrir menú" data-i18n-aria="menu.aria" aria-expanded="false" aria-controls="menu">
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
       </div>
@@ -49,31 +50,31 @@
     <section class="hero" id="inicio">
       <div class="container hero__grid">
         <div class="hero__text reveal">
-          <p class="eyebrow"><span class="dot"></span> Disponible para nuevas oportunidades</p>
-          <h1>Hola, soy <span class="accent">Sergio Leguizamo</span></h1>
-          <p class="hero__role mono">&gt; Desarrollador de Software <span class="cursor">_</span></p>
-          <p class="hero__lead">Construyo sistemas backend y full stack robustos con <strong>C#</strong>, <strong>.NET</strong>, <strong>Angular</strong> y <strong>SQL Server</strong>, aplicando Docker, CI/CD con Jenkins y metodologías ágiles.</p>
+          <p class="eyebrow" data-i18n="hero.eyebrow"><span class="dot"></span> Disponible para nuevas oportunidades</p>
+          <h1 data-i18n="hero.title">Hola, soy <span class="accent">Sergio Leguizamo</span></h1>
+          <p class="hero__role mono" data-i18n="hero.role">&gt; Desarrollador de Software <span class="cursor">_</span></p>
+          <p class="hero__lead" data-i18n="hero.lead">Construyo sistemas backend y full stack robustos con <strong>C#</strong>, <strong>.NET</strong>, <strong>Angular</strong> y <strong>SQL Server</strong>, aplicando Docker, CI/CD con Jenkins y metodologías ágiles.</p>
           <div class="hero__cta">
-            <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
+            <a href="#proyectos" class="btn btn--primary" data-i18n="hero.cta">Ver proyectos</a>
             <a href="CV-Sergio-Leguizamo.pdf" class="btn btn--ghost" download>
               <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
-              Descargar CV
+              <span data-i18n="hero.cv">Descargar CV</span>
             </a>
           </div>
-          <ul class="socials" aria-label="Redes">
+          <ul class="socials" aria-label="Redes" data-i18n-aria="socials.aria">
             <li><a href="https://github.com/Leguizamo2502" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg></a></li>
             <li><a href="https://www.linkedin.com/in/sergio-leguizamo-5a688535a" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg></a></li>
-            <li><a href="mailto:vargasleguizamo95@gmail.com" aria-label="Correo"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a></li>
+            <li><a href="mailto:vargasleguizamo95@gmail.com" aria-label="Correo" data-i18n-aria="contact.email"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a></li>
             <li><a href="https://wa.me/573219464198" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.7 17.8L0 24l6.3-1.7a11.8 11.8 0 0 0 5.7 1.4c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8.3z"/></svg></a></li>
           </ul>
         </div>
         <div class="hero__photo reveal">
           <div class="photo-frame">
-            <img src="img/foto.jpg" alt="Foto de Sergio Andrés Leguizamo Vargas" width="640" height="640">
+            <img src="img/foto.jpg" alt="Foto de Sergio Andrés Leguizamo Vargas" data-i18n-alt="hero.photoAlt" width="640" height="640">
           </div>
           <div class="code-card mono" aria-hidden="true">
             <div class="code-card__bar"><i></i><i></i><i></i></div>
-<pre><span class="k">var</span> sergio = <span class="k">new</span> <span class="t">Developer</span> {
+<pre data-i18n="hero.code"><span class="k">var</span> sergio = <span class="k">new</span> <span class="t">Developer</span> {
   Stack = [<span class="s">"C#"</span>, <span class="s">".NET"</span>, <span class="s">"Angular"</span>],
   Ciudad = <span class="s">"Neiva, Huila"</span>,
   Disponible = <span class="k">true</span>
@@ -86,17 +87,17 @@
     <!-- SOBRE MÍ -->
     <section class="section" id="sobre-mi">
       <div class="container">
-        <h2 class="section__title reveal"><span class="mono">01.</span> Sobre mí</h2>
+        <h2 class="section__title reveal"><span class="mono">01.</span> <span data-i18n="nav.about">Sobre mí</span></h2>
         <div class="about reveal">
           <div class="about__text">
-            <p>Soy <strong>Tecnólogo en Análisis y Desarrollo de Software (ADSO)</strong> del SENA y actualmente estudio <strong>Ingeniería de Software</strong> en la Corporación Universitaria Iberoamericana.</p>
-            <p>Tengo experiencia en desarrollo backend, full stack y soporte de TI. Me apasiona construir sistemas sólidos y mantenibles, cuidando la calidad del código, el modelado de datos y la experiencia de usuario.</p>
-            <p>Trabajo con metodologías ágiles (Scrum), contenedores con Docker y pipelines de CI/CD con Jenkins. Me enfoco en resolver problemas con pensamiento sistémico, y me desenvuelvo bien con autogestión en entornos de trabajo remoto.</p>
+            <p data-i18n="about.p1">Soy <strong>Tecnólogo en Análisis y Desarrollo de Software (ADSO)</strong> del SENA y actualmente estudio <strong>Ingeniería de Software</strong> en la Corporación Universitaria Iberoamericana.</p>
+            <p data-i18n="about.p2">Tengo experiencia en desarrollo backend, full stack y soporte de TI. Me apasiona construir sistemas sólidos y mantenibles, cuidando la calidad del código, el modelado de datos y la experiencia de usuario.</p>
+            <p data-i18n="about.p3">Trabajo con metodologías ágiles (Scrum), contenedores con Docker y pipelines de CI/CD con Jenkins. Me enfoco en resolver problemas con pensamiento sistémico, y me desenvuelvo bien con autogestión en entornos de trabajo remoto.</p>
           </div>
           <ul class="stats">
-            <li><strong>3+</strong><span>años formándome en desarrollo de software</span></li>
-            <li><strong>1</strong><span>plataforma empresarial full stack en producción (DPS Carga Datos)</span></li>
-            <li><strong>CI/CD</strong><span>despliegues automatizados con Docker y Jenkins</span></li>
+            <li><strong>3+</strong><span data-i18n="about.stat1">años formándome en desarrollo de software</span></li>
+            <li><strong>1</strong><span data-i18n="about.stat2">plataforma empresarial full stack en producción (DPS Carga Datos)</span></li>
+            <li><strong>CI/CD</strong><span data-i18n="about.stat3">despliegues automatizados con Docker y Jenkins</span></li>
           </ul>
         </div>
       </div>
@@ -105,23 +106,23 @@
     <!-- HABILIDADES -->
     <section class="section section--alt" id="habilidades">
       <div class="container">
-        <h2 class="section__title reveal"><span class="mono">02.</span> Habilidades</h2>
+        <h2 class="section__title reveal"><span class="mono">02.</span> <span data-i18n="nav.skills">Habilidades</span></h2>
         <div class="skills">
           <article class="skill-card reveal">
-            <h3>Lenguajes y frameworks</h3>
+            <h3 data-i18n="skills.h1">Lenguajes y frameworks</h3>
             <ul class="tags"><li>C#</li><li>ASP.NET Core</li><li>Entity Framework Core</li><li>Angular</li><li>TypeScript</li><li>RxJS</li><li>Java</li><li>JavaScript</li><li>PHP</li><li>HTML / CSS</li></ul>
           </article>
           <article class="skill-card reveal">
-            <h3>Bases de datos y DevOps</h3>
-            <ul class="tags"><li>SQL Server</li><li>PostgreSQL</li><li>Docker</li><li>Jenkins</li><li>Git</li><li>Postman</li><li>Linux (Ubuntu)</li><li>Hangfire</li><li>Integración de APIs</li></ul>
+            <h3 data-i18n="skills.h2">Bases de datos y DevOps</h3>
+            <ul class="tags"><li>SQL Server</li><li>PostgreSQL</li><li>Docker</li><li>Jenkins</li><li>Git</li><li>Postman</li><li>Linux (Ubuntu)</li><li>Hangfire</li><li data-i18n="skills.apis">Integración de APIs</li></ul>
           </article>
           <article class="skill-card reveal">
-            <h3>Diseño y metodologías</h3>
-            <ul class="tags"><li>Figma</li><li>UI/UX</li><li>Scrum</li><li>Desarrollo ágil</li><li>Modelado de datos</li><li>Pensamiento sistémico</li></ul>
+            <h3 data-i18n="skills.h3">Diseño y metodologías</h3>
+            <ul class="tags"><li>Figma</li><li>UI/UX</li><li>Scrum</li><li data-i18n="skills.agile">Desarrollo ágil</li><li data-i18n="skills.modeling">Modelado de datos</li><li data-i18n="skills.systems">Pensamiento sistémico</li></ul>
           </article>
           <article class="skill-card reveal">
-            <h3>Habilidades blandas</h3>
-            <ul class="tags"><li>Autogestión</li><li>Resolución de problemas</li><li>Trabajo en equipo</li><li>Comunicación asertiva</li></ul>
+            <h3 data-i18n="skills.h4">Habilidades blandas</h3>
+            <ul class="tags"><li data-i18n="skills.self">Autogestión</li><li data-i18n="skills.problem">Resolución de problemas</li><li data-i18n="skills.team">Trabajo en equipo</li><li data-i18n="skills.comm">Comunicación asertiva</li></ul>
           </article>
         </div>
       </div>
@@ -130,38 +131,38 @@
     <!-- PROYECTOS -->
     <section class="section" id="proyectos">
       <div class="container">
-        <h2 class="section__title reveal"><span class="mono">03.</span> Proyectos</h2>
+        <h2 class="section__title reveal"><span class="mono">03.</span> <span data-i18n="nav.projects">Proyectos</span></h2>
 
         <!-- DPS Carga Datos -->
         <article class="featured reveal">
           <div class="featured__body">
-            <p class="featured__label mono">Proyecto profesional · Quintero Narváez S.A.S.</p>
+            <p class="featured__label mono" data-i18n="dps.label">Proyecto profesional · Quintero Narváez S.A.S.</p>
             <h3>DPS Carga Datos</h3>
-            <p>Plataforma interna para registrar y controlar la producción en planta. Reemplaza las planillas en papel y Excel: operarios y supervisores registran lo que ocurre en cada máquina y turno, y la gerencia ve el rendimiento real en tableros.</p>
+            <p data-i18n="dps.desc">Plataforma interna para registrar y controlar la producción en planta. Reemplaza las planillas en papel y Excel: operarios y supervisores registran lo que ocurre en cada máquina y turno, y la gerencia ve el rendimiento real en tableros.</p>
             <ul class="featured__parts">
-              <li><strong>Producción:</strong> órdenes, registros por turno, tiempos muertos y novedades</li>
-              <li><strong>Procesos de planta:</strong> soplado, termoencogible, serigrafía, despachos e insumos</li>
-              <li><strong>Dashboards</strong> con gráficas de producción, metas y costos de mano de obra</li>
-              <li><strong>Planificación</strong> con datos integrados desde la API de <strong>Siigo</strong></li>
-              <li><strong>Reportes:</strong> tiquetes en PDF e importación/exportación en Excel</li>
-              <li><strong>Seguridad:</strong> JWT en cookies HttpOnly con refresh token, protección CSRF y permisos por rol</li>
-              <li><strong>DevOps:</strong> Docker y pipeline de Jenkins con migraciones automáticas en cada despliegue</li>
+              <li data-i18n="dps.f1"><strong>Producción:</strong> órdenes, registros por turno, tiempos muertos y novedades</li>
+              <li data-i18n="dps.f2"><strong>Procesos de planta:</strong> soplado, termoencogible, serigrafía, despachos e insumos</li>
+              <li data-i18n="dps.f3"><strong>Dashboards</strong> con gráficas de producción, metas y costos de mano de obra</li>
+              <li data-i18n="dps.f4"><strong>Planificación</strong> con datos integrados desde la API de <strong>Siigo</strong></li>
+              <li data-i18n="dps.f5"><strong>Reportes:</strong> tiquetes en PDF e importación/exportación en Excel</li>
+              <li data-i18n="dps.f6"><strong>Seguridad:</strong> JWT en cookies HttpOnly con refresh token, protección CSRF y permisos por rol</li>
+              <li data-i18n="dps.f7"><strong>DevOps:</strong> Docker y pipeline de Jenkins con migraciones automáticas en cada despliegue</li>
             </ul>
             <ul class="tags tags--sm"><li>ASP.NET Core 8</li><li>EF Core 9</li><li>SQL Server</li><li>Angular 21</li><li>Angular Material</li><li>Chart.js</li><li>Hangfire</li><li>QuestPDF</li><li>Docker</li><li>Jenkins</li></ul>
             <p class="featured__private">
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-              Código en repositorio privado de la organización · En producción
+              <span data-i18n="dps.private">Código en repositorio privado de la organización · En producción</span>
             </p>
           </div>
           <div class="featured__visual" aria-hidden="true">
             <div class="arch">
-              <div class="arch__node arch__node--wide">Angular 21<br><small>Portal web · Material · Chart.js</small></div>
+              <div class="arch__node arch__node--wide">Angular 21<br><small data-i18n="arch.webMat">Portal web · Material · Chart.js</small></div>
               <div class="arch__line"></div>
-              <div class="arch__node arch__node--main">ASP.NET Core 8 API<br><small>~38 controladores · arquitectura por capas</small></div>
+              <div class="arch__node arch__node--main">ASP.NET Core 8 API<br><small data-i18n="arch.controllers">~38 controladores · arquitectura por capas</small></div>
               <div class="arch__line"></div>
               <div class="arch__node">SQL Server<br><small>EF Core 9</small></div>
-              <div class="arch__node">Siigo<br><small>API externa</small></div>
-              <div class="arch__node arch__node--wide">Docker + Jenkins<br><small>CI/CD a producción</small></div>
+              <div class="arch__node">Siigo<br><small data-i18n="arch.external">API externa</small></div>
+              <div class="arch__node arch__node--wide">Docker + Jenkins<br><small data-i18n="arch.cicd">CI/CD a producción</small></div>
             </div>
           </div>
         </article>
@@ -169,32 +170,32 @@
         <!-- Portal Agro -->
         <article class="featured featured--reverse reveal">
           <div class="featured__body">
-            <p class="featured__label mono">Proyecto formativo · SENA</p>
-            <h3>Portal Agro Comercial del Huila</h3>
-            <p>Plataforma para el sector agrícola del Huila, desarrollada como proyecto formativo del tecnólogo ADSO. Está compuesta por varias piezas que trabajan juntas:</p>
+            <p class="featured__label mono" data-i18n="agro.label">Proyecto formativo · SENA</p>
+            <h3 data-i18n="agro.title">Portal Agro Comercial del Huila</h3>
+            <p data-i18n="agro.desc">Plataforma para el sector agrícola del Huila, desarrollada como proyecto formativo del tecnólogo ADSO. Está compuesta por varias piezas que trabajan juntas:</p>
             <ul class="featured__parts">
-              <li><strong>API REST</strong> en C# / .NET</li>
-              <li><strong>Portal web</strong> en Angular y TypeScript</li>
-              <li><strong>App móvil</strong> en TypeScript</li>
-              <li><strong>Base de datos</strong> con scripts de automatización</li>
-              <li><strong>CI/CD</strong> con Jenkins y despliegue en contenedores Docker</li>
+              <li data-i18n="agro.f1"><strong>API REST</strong> en C# / .NET</li>
+              <li data-i18n="agro.f2"><strong>Portal web</strong> en Angular y TypeScript</li>
+              <li data-i18n="agro.f3"><strong>App móvil</strong> en TypeScript</li>
+              <li data-i18n="agro.f4"><strong>Base de datos</strong> con scripts de automatización</li>
+              <li data-i18n="agro.f5"><strong>CI/CD</strong> con Jenkins y despliegue en contenedores Docker</li>
             </ul>
             <ul class="tags tags--sm"><li>C#</li><li>.NET</li><li>Angular</li><li>TypeScript</li><li>SQL</li><li>Docker</li><li>Jenkins</li></ul>
             <div class="featured__links">
               <a href="https://github.com/Leguizamo2502/portal-agro-huila-api" target="_blank" rel="noopener" class="link">API →</a>
-              <a href="https://github.com/Leguizamo2502/portal-agro-portal" target="_blank" rel="noopener" class="link">Portal web →</a>
-              <a href="https://github.com/Leguizamo2502/Portal-Agro-Movil" target="_blank" rel="noopener" class="link">App móvil →</a>
-              <a href="https://github.com/Leguizamo2502/portal-agro-db" target="_blank" rel="noopener" class="link">Base de datos →</a>
+              <a href="https://github.com/Leguizamo2502/portal-agro-portal" target="_blank" rel="noopener" class="link" data-i18n="agro.linkWeb">Portal web →</a>
+              <a href="https://github.com/Leguizamo2502/Portal-Agro-Movil" target="_blank" rel="noopener" class="link" data-i18n="agro.linkMobile">App móvil →</a>
+              <a href="https://github.com/Leguizamo2502/portal-agro-db" target="_blank" rel="noopener" class="link" data-i18n="agro.linkDb">Base de datos →</a>
             </div>
           </div>
           <div class="featured__visual" aria-hidden="true">
             <div class="arch">
-              <div class="arch__node">Angular<br><small>Portal web</small></div>
-              <div class="arch__node">Móvil<br><small>TypeScript</small></div>
+              <div class="arch__node">Angular<br><small data-i18n="arch.web">Portal web</small></div>
+              <div class="arch__node"><span data-i18n="arch.mobile">Móvil</span><br><small>TypeScript</small></div>
               <div class="arch__line"></div>
               <div class="arch__node arch__node--main">.NET API<br><small>C#</small></div>
               <div class="arch__line"></div>
-              <div class="arch__node">SQL<br><small>Base de datos</small></div>
+              <div class="arch__node">SQL<br><small data-i18n="arch.db">Base de datos</small></div>
               <div class="arch__node">Docker<br><small>+ Jenkins</small></div>
             </div>
           </div>
@@ -205,26 +206,26 @@
     <!-- EXPERIENCIA -->
     <section class="section section--alt" id="experiencia">
       <div class="container">
-        <h2 class="section__title reveal"><span class="mono">04.</span> Experiencia</h2>
+        <h2 class="section__title reveal"><span class="mono">04.</span> <span data-i18n="nav.experience">Experiencia</span></h2>
         <ol class="timeline">
           <li class="reveal">
-            <span class="timeline__date mono">Dic 2025 — Actualidad</span>
-            <h3>Desarrollador de Software y Soporte de TI</h3>
+            <span class="timeline__date mono" data-i18n="exp1.date">Dic 2025 — Actualidad</span>
+            <h3 data-i18n="exp1.title">Desarrollador de Software y Soporte de TI</h3>
             <p class="timeline__org">Quintero Narváez S.A.S. · Neiva, Colombia</p>
             <ul>
-              <li>Desarrollo full stack de <strong>DPS Carga Datos</strong>, la plataforma interna de control de producción en planta (ASP.NET Core 8, Angular 21, SQL Server), con integración a la API de Siigo y despliegue continuo con Docker y Jenkins.</li>
-              <li>Desarrollo e implementación de soluciones de software a medida que optimizan procesos internos.</li>
-              <li>Mantenimiento y supervisión de la infraestructura tecnológica de la empresa.</li>
-              <li>Soporte técnico especializado a usuarios finales y resolución de incidencias.</li>
+              <li data-i18n="exp1.b1">Desarrollo full stack de <strong>DPS Carga Datos</strong>, la plataforma interna de control de producción en planta (ASP.NET Core 8, Angular 21, SQL Server), con integración a la API de Siigo y despliegue continuo con Docker y Jenkins.</li>
+              <li data-i18n="exp1.b2">Desarrollo e implementación de soluciones de software a medida que optimizan procesos internos.</li>
+              <li data-i18n="exp1.b3">Mantenimiento y supervisión de la infraestructura tecnológica de la empresa.</li>
+              <li data-i18n="exp1.b4">Soporte técnico especializado a usuarios finales y resolución de incidencias.</li>
             </ul>
           </li>
           <li class="reveal">
             <span class="timeline__date mono">Nov 2023</span>
-            <h3>Desarrollador de Software</h3>
+            <h3 data-i18n="exp2.title">Desarrollador de Software</h3>
             <p class="timeline__org">I.E. Misael Pastrana Borrero · Huila, Colombia</p>
             <ul>
-              <li>Diseño y desarrollo de un sistema para el control e inventario de productos.</li>
-              <li>Aplicación de buenas prácticas de modelado de datos y diseño UI/UX.</li>
+              <li data-i18n="exp2.b1">Diseño y desarrollo de un sistema para el control e inventario de productos.</li>
+              <li data-i18n="exp2.b2">Aplicación de buenas prácticas de modelado de datos y diseño UI/UX.</li>
             </ul>
           </li>
         </ol>
@@ -234,24 +235,24 @@
     <!-- EDUCACIÓN -->
     <section class="section" id="educacion">
       <div class="container">
-        <h2 class="section__title reveal"><span class="mono">05.</span> Educación</h2>
+        <h2 class="section__title reveal"><span class="mono">05.</span> <span data-i18n="nav.education">Educación</span></h2>
         <div class="edu">
           <article class="edu__card reveal">
-            <span class="badge">En curso</span>
-            <h3>Ingeniería de Software</h3>
+            <span class="badge" data-i18n="edu.inProgress">En curso</span>
+            <h3 data-i18n="edu1.title">Ingeniería de Software</h3>
             <p>Corporación Universitaria Iberoamericana</p>
-            <span class="mono muted">2026 — Actualidad</span>
+            <span class="mono muted" data-i18n="edu1.date">2026 — Actualidad</span>
           </article>
           <article class="edu__card reveal">
-            <span class="badge badge--ok">Titulado</span>
-            <h3>Tecnólogo en Análisis y Desarrollo de Software (ADSO)</h3>
+            <span class="badge badge--ok" data-i18n="edu.graduated">Titulado</span>
+            <h3 data-i18n="edu2.title">Tecnólogo en Análisis y Desarrollo de Software (ADSO)</h3>
             <p>SENA · Neiva, Huila</p>
-            <span class="mono muted">Dic 2023 — Jun 2026</span>
-            <p class="edu__note">Más de 3.000 horas de formación, incluida la etapa práctica, en requisitos, diseño, desarrollo, implantación y calidad del software.</p>
+            <span class="mono muted" data-i18n="edu2.date">Dic 2023 — Jun 2026</span>
+            <p class="edu__note" data-i18n="edu2.note">Más de 3.000 horas de formación, incluida la etapa práctica, en requisitos, diseño, desarrollo, implantación y calidad del software.</p>
           </article>
           <article class="edu__card reveal">
-            <span class="badge badge--ok">Titulado</span>
-            <h3>Técnico en Programación de Software</h3>
+            <span class="badge badge--ok" data-i18n="edu.graduated">Titulado</span>
+            <h3 data-i18n="edu3.title">Técnico en Programación de Software</h3>
             <p>SENA · Teruel, Huila</p>
             <span class="mono muted">2022 — Nov 2023</span>
           </article>
@@ -262,16 +263,16 @@
     <!-- CONTACTO -->
     <section class="section section--alt" id="contacto">
       <div class="container contact reveal">
-        <h2 class="section__title section__title--center"><span class="mono">06.</span> Contacto</h2>
-        <p class="contact__lead">¿Tienes una oferta, un proyecto o simplemente quieres hablar? Escríbeme y te respondo lo antes posible.</p>
+        <h2 class="section__title section__title--center"><span class="mono">06.</span> <span data-i18n="nav.contact">Contacto</span></h2>
+        <p class="contact__lead" data-i18n="contact.lead">¿Tienes una oferta, un proyecto o simplemente quieres hablar? Escríbeme y te respondo lo antes posible.</p>
         <div class="contact__grid">
           <a class="contact__item" href="mailto:vargasleguizamo95@gmail.com">
             <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-            <span><strong>Correo</strong>vargasleguizamo95@gmail.com</span>
+            <span><strong data-i18n="contact.email">Correo</strong>vargasleguizamo95@gmail.com</span>
           </a>
           <a class="contact__item" href="https://wa.me/573219464198" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-            <span><strong>WhatsApp / Teléfono</strong>+57 321 946 4198</span>
+            <span><strong data-i18n="contact.phone">WhatsApp / Teléfono</strong>+57 321 946 4198</span>
           </a>
           <a class="contact__item" href="https://www.linkedin.com/in/sergio-leguizamo-5a688535a" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5z"/></svg>
@@ -282,8 +283,8 @@
             <span><strong>GitHub</strong>Leguizamo2502</span>
           </a>
         </div>
-        <p class="contact__loc mono">📍 Neiva, Huila, Colombia · Abierto a trabajo remoto</p>
-        <a href="CV-Sergio-Leguizamo.pdf" class="btn btn--primary" download>Descargar CV (PDF)</a>
+        <p class="contact__loc mono" data-i18n="contact.loc">📍 Neiva, Huila, Colombia · Abierto a trabajo remoto</p>
+        <a href="CV-Sergio-Leguizamo.pdf" class="btn btn--primary" download data-i18n="contact.cv">Descargar CV (PDF)</a>
       </div>
     </section>
   </main>
@@ -291,10 +292,11 @@
   <footer class="footer">
     <div class="container footer__inner">
       <p>© <span id="year">2026</span> Sergio Andrés Leguizamo Vargas</p>
-      <a href="#inicio" class="link">Volver arriba ↑</a>
+      <a href="#inicio" class="link" data-i18n="footer.top">Volver arriba ↑</a>
     </div>
   </footer>
 
+  <script src="i18n.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
